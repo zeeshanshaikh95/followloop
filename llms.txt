@@ -1,0 +1,50 @@
+# FollowLoop for Gmail
+
+> FollowLoop is a Chrome extension by ZS Tech that reminds you to follow up in Gmail. It never sends emails for you. No account, no signup, and your follow-up data stays in your browser.
+
+## What it is
+
+FollowLoop for Gmail is a Gmail follow-up reminder and email follow-up tracker for freelancers, salespeople, recruiters and small business owners in the US and EU who use Gmail.
+
+After sending an email, tap “Remind me in 2 days” inside Gmail. FollowLoop reminds you when it is time to follow up. You send the follow-up and get paid.
+
+It is honest by design:
+- It does not auto-send emails.
+- It does not use a tracking pixel for real open tracking.
+- It does not sync across devices.
+
+## Free plan
+
+- 5 active follow-ups
+- 6 ready messages
+- Delete follow-ups
+- Manual open marking
+- No account, no signup
+- Data stays in your browser
+
+## Extra plan
+
+- Unlimited follow-ups
+- All 10 ready messages plus your own
+- Remind again and again up to 10 times (Day 2, 5, 9)
+- Interested-people alerts
+- Invoice nudges
+- Team assign
+- Summary of who is waiting
+
+## Pricing
+
+- Founding offer: $2/month for the first 100 users. Price locked for life.
+- Then: $6/month billed annually ($72/year), or $9/month month-to-month.
+- 7-day refund. Cancel anytime. No charge from next month.
+
+## Links
+
+- Website: https://followloop.zstech.space/
+- Privacy note: https://followloop.zstech.space/privacy.html
+- ZS Tech: https://zstech.space/
+- Contact: mailto:zstech103@gmail.com
+
+## Disclaimer
+
+Gmail is a trademark of Google LLC. FollowLoop is not affiliated with or endorsed by Google.

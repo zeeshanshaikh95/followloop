@@ -1,0 +1,713 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FollowLoop - Gmail Follow-Up Reminder &amp; Email Tracker</title>
+  <meta name="description" content="FollowLoop reminds you to follow up in Gmail so no client is forgotten. Free forever, Extra $2/mo founding offer. No account, your data stays private.">
+  <meta name="keywords" content="gmail follow up extension, gmail follow up reminder, email follow up tracker, freelancer invoice follow up gmail, private gmail follow up extension no account, FollowLoop, Chrome extension">
+  <meta name="author" content="ZS Tech">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="theme-color" content="#0b1026">
+  <link rel="canonical" href="https://followloop.zstech.space/">
+
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/logo.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FollowLoop">
+  <meta property="og:title" content="FollowLoop - Gmail Follow-Up Reminder &amp; Email Tracker">
+  <meta property="og:description" content="FollowLoop reminds you to follow up in Gmail so no client is forgotten. Free forever, Extra $2/mo founding offer. No account, your data stays private.">
+  <meta property="og:url" content="https://followloop.zstech.space/">
+  <meta property="og:image" content="https://followloop.zstech.space/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="FollowLoop for Gmail — Never chase a client again.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="FollowLoop - Gmail Follow-Up Reminder &amp; Email Tracker">
+  <meta name="twitter:description" content="FollowLoop reminds you to follow up in Gmail so no client is forgotten. Free forever, Extra $2/mo founding offer. No account, your data stays private.">
+  <meta name="twitter:image" content="https://followloop.zstech.space/assets/og-image.png">
+  <meta name="twitter:image:alt" content="FollowLoop for Gmail — Never chase a client again.">
+
+  <link rel="preload" href="/assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/logo.png" as="image">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Does FollowLoop auto-send my follow-up emails?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. FollowLoop never sends emails for you. It reminds you when it is time to follow up, and you send the email yourself."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is my email data private?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. There is no account and no signup. Your follow-ups stay in your browser on your computer. They do not sync across devices."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does it work on mobile Gmail?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. FollowLoop is a Chrome extension, so it works in Gmail on a computer. The Gmail mobile app does not support Chrome extensions."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How is FollowLoop different from Boomerang and cloudHQ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "FollowLoop does one job: it reminds you to follow up. It is simpler, has a free-forever plan, and keeps your data in your browser. Boomerang and cloudHQ are bigger tools with accounts and more features."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I cancel anytime?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Cancel anytime and you will not be charged from the next month. If you are not happy in the first 7 days, ask for a refund."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I get my Premium code after paying?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "After checkout, you receive a Premium code. Open the FollowLoop popup in Chrome, enter the code, and Extra unlocks. Keep the code safe."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What happens after the first 100 founding users?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The $2/month founding offer ends after the first 100 users. New users pay $6/month billed annually ($72/year) or $9/month month-to-month. Anyone who joined at $2 keeps that price for life."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "FollowLoop",
+    "alternateName": "FollowLoop for Gmail",
+    "applicationCategory": "Productivity",
+    "operatingSystem": "Chrome",
+    "description": "FollowLoop is a private Gmail follow-up reminder extension. It reminds you when it is time to follow up. It never sends emails for you.",
+    "url": "https://followloop.zstech.space/",
+    "image": "https://followloop.zstech.space/assets/og-image.png",
+    "isAccessibleForFree": true,
+    "featureList": [
+      "Summary",
+      "Remind me to follow up",
+      "Waiting for a reply",
+      "Remind again and again",
+      "Ready messages",
+      "Follow up with many people",
+      "Give to a teammate",
+      "Interested people alerts"
+    ],
+    "publisher": {
+      "@type": "Organization",
+      "name": "ZS Tech",
+      "url": "https://zstech.space/"
+    },
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Free",
+        "price": "0",
+        "priceCurrency": "USD",
+        "description": "5 active follow-ups, 6 ready messages, delete follow-ups and manual open marking. Free forever."
+      },
+      {
+        "@type": "Offer",
+        "name": "Extra",
+        "price": "6.00",
+        "priceCurrency": "USD",
+        "description": "$6 per month billed annually at $72 per year. Unlimited follow-ups, all 10 ready messages plus your own, repeat reminders, interested-people alerts, invoice nudges, team assign and a summary of who is waiting."
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <svg class="svg-sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 7 9 6 9-6"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+    <symbol id="i-loop" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14.9-3M4 5v5h5"/><path d="M4 13a8 8 0 0 0 14.9 3M20 19v-5h-5"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M10 21h4"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+    <symbol id="i-team" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m20 6-11 11-5-5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2l2.2 6.8L21 11l-6.8 2.2L12 20l-2.2-6.8L3 11l6.8-2.2z"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    <symbol id="i-invoice" viewBox="0 0 24 24"><path d="M6 2h12v20l-3-2-3 2-3-2-3 2z"/><path d="M9 7h6M9 11h6M9 15h3"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4z"/><path d="M22 2 11 13"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+  </svg>
+
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" aria-label="FollowLoop home">
+        <img src="/assets/logo.png" alt="FollowLoop logo" width="40" height="40">
+        <span class="brand-text">FollowLoop <small>for Gmail</small></span>
+      </a>
+
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#story">Story</a>
+        <a href="#how">How it works</a>
+        <a href="#features">Features</a>
+        <a href="#compare">Compare</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <a class="btn btn-primary btn-sm header-cta" href="#install">Add to Chrome — Free</a>
+
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-controls="mobileMenu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <nav aria-label="Mobile navigation">
+        <a href="#story">Story</a>
+        <a href="#how">How it works</a>
+        <a href="#features">Features</a>
+        <a href="#compare">Compare</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn btn-primary" href="#install">Add to Chrome — Free</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy" data-reveal>
+          <span class="eyebrow"><span class="dot"></span> FollowLoop for Gmail · Chrome extension by ZS Tech</span>
+
+          <h1 id="hero-title">
+            You sent the email. They never replied.
+            <span class="h1-accent">You lost the client.</span>
+          </h1>
+
+          <p class="hero-sub">
+            FollowLoop remembers, so you never chase a client again. Tap
+            <strong>“Remind me in 2 days”</strong> in Gmail. We remind you when it is
+            time. You send the follow-up.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#install">Add to Chrome — Free</a>
+            <a class="btn btn-outline" href="#pricing">Get Extra — $2/mo founding offer</a>
+          </div>
+
+          <p class="hero-micro"><span class="check">✓</span> No account <span class="sep">·</span> No signup <span class="sep">·</span> Your data stays in your browser</p>
+
+          <ul class="hero-points">
+            <li><svg class="icon"><use href="#i-mail"/></svg> Works inside Gmail</li>
+            <li><svg class="icon"><use href="#i-clock"/></svg> 5 free follow-ups</li>
+            <li><svg class="icon"><use href="#i-lock"/></svg> Private by design</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" data-reveal style="--delay: 120ms">
+          <div class="loop-orbit" aria-hidden="true">
+            <span class="orbit-ring"></span>
+            <span class="orbit-ring orbit-ring--two"></span>
+            <svg class="orbit-arrow" viewBox="0 0 320 320" fill="none">
+              <path d="M160 18a142 142 0 1 1-100.4 41.6" stroke="url(#orbitGrad)" stroke-width="2" stroke-linecap="round" stroke-dasharray="12 18"/>
+              <path d="M58 46l2 36 35-9" stroke="url(#orbitGrad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <defs>
+                <linearGradient id="orbitGrad" x1="20" y1="20" x2="300" y2="300" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#a78bfa"/><stop offset=".55" stop-color="#38bdf8"/><stop offset="1" stop-color="#7c3aed"/>
+                </linearGradient>
+              </defs>
+            </svg>
+            <div class="logo-badge">
+              <img src="/assets/logo.png" alt="FollowLoop envelope and loop logo" width="96" height="96">
+            </div>
+            <span class="orbit-chip orbit-chip--one">Day 2</span>
+            <span class="orbit-chip orbit-chip--two">Day 5</span>
+            <span class="orbit-chip orbit-chip--three">Day 9</span>
+          </div>
+
+          <div class="compose-demo" aria-label="Example Gmail compose window with a FollowLoop reminder button">
+            <div class="compose-bar">
+              <span class="win-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="compose-title">New message</span>
+              <span class="demo-pill">Demo</span>
+            </div>
+            <div class="compose-field"><span>To</span> sarah@acme.com</div>
+            <div class="compose-field"><span>Subject</span> Invoice #2041 — March</div>
+            <div class="compose-body">
+              <p>Hi Sarah,</p>
+              <p>Just sending over the invoice for last month. Let me know if you need anything else.</p>
+              <p>Thanks,<br>Alex</p>
+            </div>
+            <div class="followloop-bar">
+              <span class="fl-brand"><img src="/assets/favicon.png" alt="" width="18" height="18"> FollowLoop</span>
+              <button class="fl-btn" id="remindBtn" type="button">
+                <svg class="icon"><use href="#i-clock"/></svg>
+                <span id="remindBtnText">Remind me in 2 days</span>
+              </button>
+            </div>
+            <div class="compose-foot">
+              <span class="compose-send">Send</span>
+              <span class="compose-hint">FollowLoop reminds you. It never sends for you.</span>
+            </div>
+          </div>
+
+          <div class="reminder-toast" id="reminderToast" role="status" aria-live="polite">
+            <span class="toast-icon"><svg class="icon"><use href="#i-bell"/></svg></span>
+            <span><strong>Reminder set</strong><small id="toastDetail">Thursday, 9:00 AM · Invoice #2041</small></span>
+            <span class="toast-check">✓</span>
+          </div>
+
+          <p class="demo-note">Demo only. The real extension adds this button inside Gmail.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-label="FollowLoop benefits">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>NO ACCOUNT</span><span>5 FREE FOLLOW-UPS</span><span>DATA STAYS IN YOUR BROWSER</span><span>WORKS INSIDE GMAIL</span><span>REMINDS YOU — YOU SEND</span><span>NO AUTO-SEND</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>NO ACCOUNT</span><span>5 FREE FOLLOW-UPS</span><span>DATA STAYS IN YOUR BROWSER</span><span>WORKS INSIDE GMAIL</span><span>REMINDS YOU — YOU SEND</span><span>NO AUTO-SEND</span>
+        </div>
+      </div>
+    </div>
+
+    <section class="section story-section" id="story" aria-labelledby="story-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <span class="kicker">The story we hear every week</span>
+          <h2 id="story-title">The freelancer invoice follow-up problem in Gmail.</h2>
+          <p class="section-lead">Monday you send a $2,000 invoice. Tuesday you get busy. Friday the client hired someone else.</p>
+        </div>
+
+        <div class="story-grid">
+          <article class="story-card" data-reveal>
+            <span class="story-time">Monday · 9:14 AM</span>
+            <span class="story-icon story-icon--purple"><svg class="icon"><use href="#i-send"/></svg></span>
+            <h3>Sent.</h3>
+            <p>You send the invoice. It is polite, clear, and ready to be paid.</p>
+            <span class="story-status">Out of your hands</span>
+          </article>
+
+          <article class="story-card" data-reveal style="--delay: 100ms">
+            <span class="story-time">Tuesday · 4:30 PM</span>
+            <span class="story-icon story-icon--blue"><svg class="icon"><use href="#i-mail"/></svg></span>
+            <h3>Forgotten.</h3>
+            <p>You get busy with the next project. The email sinks to page 3 of your inbox.</p>
+            <span class="story-status">No reminder</span>
+          </article>
+
+          <article class="story-card story-card--lost" data-reveal style="--delay: 200ms">
+            <span class="story-time">Friday · 11:02 AM</span>
+            <span class="story-icon story-icon--gold"><svg class="icon"><use href="#i-clock"/></svg></span>
+            <h3>Lost.</h3>
+            <p>The client hires someone else. Not because you were worse — because you disappeared.</p>
+            <span class="story-status">$2,000 gone</span>
+          </article>
+        </div>
+
+        <div class="story-truth" data-reveal>
+          <p>The email did not fail. <span class="serif">The follow-up did.</span></p>
+          <a class="textlink" href="#how">Fix the follow-up <svg class="icon"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="how" aria-labelledby="how-title">
+      <div class="wrap">
+        <div class="section-head section-head--center" data-reveal>
+          <span class="kicker">The fix, in 3 simple steps</span>
+          <h2 id="how-title">A Gmail follow-up reminder that does the remembering for you.</h2>
+          <p class="section-lead">No new app. No new tab. No account. Just one button inside Gmail.</p>
+        </div>
+
+        <div class="steps">
+          <article class="step" data-reveal>
+            <span class="step-num">01</span>
+            <span class="step-icon"><svg class="icon"><use href="#i-send"/></svg></span>
+            <h3>Send your email in Gmail.</h3>
+            <p>Write it like you normally would. FollowLoop sits quietly above the compose box.</p>
+          </article>
+          <article class="step" data-reveal style="--delay: 100ms">
+            <span class="step-num">02</span>
+            <span class="step-icon"><svg class="icon"><use href="#i-clock"/></svg></span>
+            <h3>Tap “Remind me in 2 days”.</h3>
+            <p>One click. Choose tomorrow, 2 days, or a week. That is the whole setup.</p>
+          </article>
+          <article class="step" data-reveal style="--delay: 200ms">
+            <span class="step-num">03</span>
+            <span class="step-icon"><svg class="icon"><use href="#i-loop"/></svg></span>
+            <h3>We remind you. You send.</h3>
+            <p>When it is time, FollowLoop nudges you. You send the follow-up and get paid.</p>
+          </article>
+        </div>
+
+        <div class="timeline-card" data-reveal>
+          <div class="timeline-head">
+            <span class="timeline-label">A follow-up sequence</span>
+            <span class="timeline-note">Stops when they reply</span>
+          </div>
+          <ol class="timeline">
+            <li class="done"><span class="tdot"></span><b>Day 0</b><small>Email sent</small></li>
+            <li class="active"><span class="tdot"></span><b>Day 2</b><small>Reminder</small></li>
+            <li><span class="tdot"></span><b>Day 5</b><small>Reminder</small></li>
+            <li><span class="tdot"></span><b>Day 9</b><small>Reminder</small></li>
+          </ol>
+          <p class="timeline-foot"><svg class="icon"><use href="#i-bell"/></svg> FollowLoop reminds you each time. You stay in control.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <span class="kicker">What FollowLoop does</span>
+          <h2 id="features-title">A Gmail follow-up extension that does one job well.</h2>
+          <p class="section-lead">No giant CRM. No cloud account. Just the follow-ups you already meant to send.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card" data-reveal>
+            <span class="feature-icon"><svg class="icon"><use href="#i-spark"/></svg></span>
+            <span class="tag tag--gold">Extra</span>
+            <h3>Summary</h3>
+            <p>See who is waiting and what needs a nudge, at a glance.</p>
+          </article>
+          <article class="feature-card" data-reveal style="--delay: 60ms">
+            <span class="feature-icon"><svg class="icon"><use href="#i-clock"/></svg></span>
+            <span class="tag tag--free">Free</span>
+            <h3>Remind me to follow up</h3>
+            <p>Pick tomorrow, 2 days, or a week. FollowLoop remembers for you.</p>
+          </article>
+          <article class="feature-card" data-reveal style="--delay: 120ms">
+            <span class="feature-icon"><svg class="icon"><use href="#i-mail"/></svg></span>
+            <span class="tag tag--free">Free</span>
+            <h3>Waiting for a reply</h3>
+            <p>Every follow-up in one clean list, so nothing slips through.</p>
+          </article>
+          <article class="feature-card" data-reveal style="--delay: 180ms">
+            <span class="feature-icon"><svg class="icon"><use href="#i-loop"/></svg></span>
+            <span class="tag tag--gold">Extra</span>
+            <h3>Remind again and again</h3>
+            <p>Up to 10 reminders on Day 2, 5, 9 and beyond. It stops when they reply.</p>
+          </article>
+          <article class="feature-card" data-reveal>
+            <span class="feature-icon"><svg class="icon"><use href="#i-copy"/></svg></span>
+            <span class="tag tag--free">Free 6</span>
+            <h3>Ready messages</h3>
+            <p>Six polite follow-up templates free. Extra unlocks all 10 plus your own.</p>
+          </article>
+          <article class="feature-card" data-reveal style="--delay: 60ms">
+            <span class="feature-icon"><svg class="icon"><use href="#i-users"/></svg></span>
+            <span class="tag tag--gold">Extra</span>
+            <h3>Follow up with many people</h3>
+            <p>Write once, send personal copies to a list of people. No copy-paste.</p>
+          </article>
+          <article class="feature-card" data-reveal style="--delay: 120ms">
+            <span class="feature-icon"><svg class="icon"><use href="#i-team"/></svg></span>
+            <span class="tag tag--gold">Extra</span>
+            <h3>Give to a teammate</h3>
+            <p>Hand a follow-up to someone on your team and keep the thread moving.</p>
+          </article>
+          <article class="feature-card" data-reveal style="--delay: 180ms">
+            <span class="feature-icon"><svg class="icon"><use href="#i-eye"/></svg></span>
+            <span class="tag tag--gold">Extra</span>
+            <h3>Interested people alerts</h3>
+            <p>Know when someone opens or replies, so you can strike while it is warm.</p>
+          </article>
+        </div>
+
+        <div class="privacy-band" data-reveal>
+          <span class="privacy-icon"><svg class="icon"><use href="#i-lock"/></svg></span>
+          <div>
+            <h3>A private Gmail follow-up extension with no account.</h3>
+            <p>No signup. No cloud sync. Your follow-ups live in your browser on your computer. That is the whole privacy policy.</p>
+          </div>
+          <a class="textlink" href="privacy.html">Read the privacy note <svg class="icon"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="compare" aria-labelledby="compare-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <span class="kicker">How it compares</span>
+          <h2 id="compare-title">An email follow-up tracker that stays simple.</h2>
+          <p class="section-lead">FollowLoop vs cloudHQ vs Boomerang. Different tools, different jobs.</p>
+        </div>
+
+        <p class="table-hint" data-reveal>Swipe to compare →</p>
+
+        <div class="table-wrap" data-reveal>
+          <table>
+            <caption class="sr-only">FollowLoop compared with cloudHQ Auto Follow Up and Boomerang</caption>
+            <thead>
+              <tr>
+                <th scope="col">What matters</th>
+                <th scope="col" class="col-fl">FollowLoop</th>
+                <th scope="col">cloudHQ Auto Follow Up</th>
+                <th scope="col">Boomerang</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Price</th>
+                <td class="col-fl"><b>$2/mo founding</b><br><small>then $6/mo annually or $9/mo monthly</small></td>
+                <td>Paid plans <small>(check site)</small></td>
+                <td>Paid plans <small>(check site)</small></td>
+              </tr>
+              <tr>
+                <th scope="row">Free plan</th>
+                <td class="col-fl"><b>Free forever</b><br><small>5 active follow-ups</small></td>
+                <td>Trial or limited free <small>(check site)</small></td>
+                <td>Limited free <small>(check site)</small></td>
+              </tr>
+              <tr>
+                <th scope="row">Account needed</th>
+                <td class="col-fl"><b>No account</b></td>
+                <td>Account + cloud</td>
+                <td>Account</td>
+              </tr>
+              <tr>
+                <th scope="row">Where your data lives</th>
+                <td class="col-fl"><b>Your browser</b></td>
+                <td>Their cloud</td>
+                <td>Their cloud</td>
+              </tr>
+              <tr>
+                <th scope="row">After you send</th>
+                <td class="col-fl"><b>Reminds you — you send</b></td>
+                <td>Auto-sends sequences</td>
+                <td>Schedules and auto-sends</td>
+              </tr>
+              <tr>
+                <th scope="row">Setup</th>
+                <td class="col-fl"><b>One click inside Gmail</b></td>
+                <td>Setup and rules</td>
+                <td>Setup</td>
+              </tr>
+              <tr>
+                <th scope="row">Best for</th>
+                <td class="col-fl"><b>Simple, private follow-ups</b></td>
+                <td>Teams and automation</td>
+                <td>Scheduling and follow-ups</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note" data-reveal>Competitor details are based on their public plans and may change. Check their sites before you buy. FollowLoop is independent and not affiliated with them.</p>
+
+        <div class="compare-callout" data-reveal>
+          <p>You do not need another CRM. <span class="serif">You need to remember the email you already wrote.</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pricing" aria-labelledby="pricing-title">
+      <div class="wrap">
+        <div class="section-head section-head--center" data-reveal>
+          <span class="kicker">Pricing</span>
+          <h2 id="pricing-title">Start free. Upgrade when you need more.</h2>
+          <p class="section-lead">Founding offer: $2/month for the first 100 users. Price locked for life.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card price-card--free" data-reveal>
+            <div class="price-head">
+              <span class="price-name">Free</span>
+              <span class="price-amount">$0<small>/forever</small></span>
+              <p>For the occasional follow-up.</p>
+            </div>
+            <ul class="price-list">
+              <li><svg class="icon"><use href="#i-check"/></svg> 5 active follow-ups</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> 6 ready messages</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Delete follow-ups</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Manual open marking</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> No account, data stays in your browser</li>
+            </ul>
+            <a class="btn btn-outline btn-block" href="#install">Add to Chrome — Free</a>
+            <p class="price-foot">Free forever. No card. No account.</p>
+          </article>
+
+          <article class="price-card price-card--gold" data-reveal style="--delay: 100ms">
+            <span class="price-badge">Founding offer · first 100</span>
+            <div class="price-head">
+              <span class="price-name">Extra</span>
+              <span class="price-amount">$2<small>/month</small></span>
+              <p><b>Price locked for life.</b> Then $6/month billed annually ($72/year) or $9/month month-to-month.</p>
+            </div>
+            <ul class="price-list">
+              <li><svg class="icon"><use href="#i-check"/></svg> Unlimited follow-ups</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> All 10 ready messages + your own</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Remind again and again — up to 10 times (Day 2, 5, 9)</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Interested-people alerts</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Invoice nudges</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Team assign</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Summary of who is waiting</li>
+            </ul>
+
+            <div class="founding-checkout" id="founding-checkout">
+              <a class="btn btn-gold btn-block" href="mailto:zstech103@gmail.com?subject=FollowLoop%20founding%20offer&amp;body=Hi%20ZS%20Tech%2C%20I%20want%20the%20%242%2Fmonth%20FollowLoop%20founding%20offer.%20Please%20send%20me%20the%20checkout%20link.">Claim $2/mo founding spot</a>
+
+              <!-- TEST STRIPE LINKS — replace with live links later. -->
+              <div class="checkout-row">
+                <a class="btn btn-outline btn-sm" href="https://buy.stripe.com/test_8x28wO9h46eO7bX9xC7Re00" data-test="true" target="_blank" rel="noopener noreferrer">Yearly — $72/year</a>
+                <a class="btn btn-outline btn-sm" href="https://buy.stripe.com/test_fZufZg3WKeLk67T4di7Re01" data-test="true" target="_blank" rel="noopener noreferrer">Monthly — $9/month</a>
+              </div>
+              <p class="checkout-note">Checkout is in test mode while we connect the live Stripe account. 7-day refund. Cancel anytime. No charge from next month.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq-layout">
+        <div class="faq-aside" data-reveal>
+          <span class="kicker">FAQ</span>
+          <h2 id="faq-title">Questions, <span class="serif">answered.</span></h2>
+          <p>Still unsure? Send a message. We usually reply the same day.</p>
+          <a class="btn btn-outline" href="mailto:zstech103@gmail.com?subject=FollowLoop%20question">Ask a question</a>
+        </div>
+
+        <div class="faq-list" data-reveal>
+          <details open>
+            <summary>Does FollowLoop auto-send my follow-up emails?<span class="faq-plus" aria-hidden="true"></span></summary>
+            <p>No. FollowLoop never sends emails for you. It reminds you when it is time to follow up, and you send the email yourself.</p>
+          </details>
+          <details>
+            <summary>Is my email data private?<span class="faq-plus" aria-hidden="true"></span></summary>
+            <p>Yes. There is no account and no signup. Your follow-ups stay in your browser on your computer. They do not sync across devices.</p>
+          </details>
+          <details>
+            <summary>Does it work on mobile Gmail?<span class="faq-plus" aria-hidden="true"></span></summary>
+            <p>No. FollowLoop is a Chrome extension, so it works in Gmail on a computer. The Gmail mobile app does not support Chrome extensions.</p>
+          </details>
+          <details>
+            <summary>How is FollowLoop different from Boomerang and cloudHQ?<span class="faq-plus" aria-hidden="true"></span></summary>
+            <p>FollowLoop does one job: it reminds you to follow up. It is simpler, has a free-forever plan, and keeps your data in your browser. Boomerang and cloudHQ are bigger tools with accounts and more features.</p>
+          </details>
+          <details>
+            <summary>Can I cancel anytime?<span class="faq-plus" aria-hidden="true"></span></summary>
+            <p>Yes. Cancel anytime and you will not be charged from the next month. If you are not happy in the first 7 days, ask for a refund.</p>
+          </details>
+          <details>
+            <summary>How do I get my Premium code after paying?<span class="faq-plus" aria-hidden="true"></span></summary>
+            <p>After checkout, you receive a Premium code. Open the FollowLoop popup in Chrome, enter the code, and Extra unlocks. Keep the code safe.</p>
+          </details>
+          <details>
+            <summary>What happens after the first 100 founding users?<span class="faq-plus" aria-hidden="true"></span></summary>
+            <p>The $2/month founding offer ends after the first 100 users. New users pay $6/month billed annually ($72/year) or $9/month month-to-month. Anyone who joined at $2 keeps that price for life.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="install" aria-labelledby="install-title">
+      <div class="wrap">
+        <div class="install-card" data-reveal>
+          <div class="install-copy">
+            <span class="kicker">Install</span>
+            <h2 id="install-title">Add FollowLoop to Chrome in 20 seconds.</h2>
+            <ol class="install-steps">
+              <li><b>Click Add to Chrome.</b> The extension installs in your browser.</li>
+              <li><b>Pin FollowLoop.</b> It appears next to your other extensions.</li>
+              <li><b>Open Gmail.</b> Send your next email and tap “Remind me in 2 days”.</li>
+            </ol>
+          </div>
+          <div class="install-actions">
+            <a class="btn btn-primary btn-block" href="mailto:zstech103@gmail.com?subject=FollowLoop%20install%20link&amp;body=Please%20send%20me%20the%20FollowLoop%20for%20Gmail%20install%20link%20when%20it%20is%20live." data-store-link="pending">Add to Chrome — Free</a>
+            <p class="install-note">FollowLoop is in final Chrome Web Store review. Leave your email and we will send the install link on launch day.</p>
+            <a class="textlink" href="mailto:zstech103@gmail.com?subject=FollowLoop%20launch%20list">Join the launch list <svg class="icon"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="final-logo"><img src="/assets/logo.png" alt="FollowLoop logo" width="72" height="72"></div>
+        <h2 id="final-title">Your next invoice is waiting. <span class="serif">Don’t let it be forgotten.</span></h2>
+        <p>Add FollowLoop to Chrome. Five follow-ups are free, forever.</p>
+        <div class="final-actions">
+          <a class="btn btn-primary" href="#install">Add to Chrome — Free</a>
+          <a class="btn btn-outline" href="#pricing">Get Extra — $2/mo founding offer</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="/" aria-label="FollowLoop home">
+          <img src="/assets/logo.png" alt="FollowLoop logo" width="36" height="36">
+          <span class="brand-text">FollowLoop <small>for Gmail</small></span>
+        </a>
+        <p>A Chrome extension by ZS Tech. It reminds you to follow up in Gmail. It never sends emails for you.</p>
+        <p class="footer-small">Gmail is a trademark of Google LLC. FollowLoop is not affiliated with or endorsed by Google.</p>
+      </div>
+
+      <nav class="footer-col" aria-label="Product">
+        <h3>Product</h3>
+        <a href="#story">Story</a>
+        <a href="#features">Features</a>
+        <a href="#compare">Compare</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <nav class="footer-col" aria-label="FollowLoop topics">
+        <h3>FollowLoop</h3>
+        <a href="#features">Gmail follow-up extension</a>
+        <a href="#how">Gmail follow-up reminder</a>
+        <a href="#compare">Email follow-up tracker</a>
+        <a href="#pricing">Freelancer invoice follow-up in Gmail</a>
+        <a href="privacy.html">Private Gmail follow-up extension</a>
+      </nav>
+
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <a href="mailto:zstech103@gmail.com">zstech103@gmail.com</a>
+        <a href="https://zstech.space/" target="_blank" rel="noopener noreferrer">ZS Tech</a>
+        <a href="privacy.html">Privacy note</a>
+        <p class="footer-copy">© <span id="year">2026</span> ZS Tech</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/script.js" defer></script>
+</body>
+</html>
