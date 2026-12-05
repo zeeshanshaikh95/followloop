@@ -27,16 +27,15 @@ After DNS propagates, GitHub will provision the HTTPS certificate. Then enable *
 ## Before going fully live
 
 1. Replace the Chrome Web Store mailto CTAs with the real listing URL when the extension is published. Search for `data-store-link="pending"` in `index.html`.
-2. Replace the two Stripe test links with live links. Search for `data-test="true"` and the `TEST STRIPE LINKS` comment in `index.html`.
-3. Once the founding checkout is live, point the “Claim $2/mo founding spot” button at the real founding checkout.
-4. Keep the pricing, feature lists, FAQ and JSON-LD in sync with the extension.
+2. Keep the pricing, feature lists, FAQ and JSON-LD in sync with the extension. FollowLoop is free for now: there are no payment links.
+3. Five features are marked FREE for now inside the extension and will become paid later. Do not add a price, launch date or deadline to the page until that changes.
 
 ## Files
 
 - `index.html` — page, copy, SEO/AEO/GEO meta, FAQ + SoftwareApplication JSON-LD
 - `styles.css` — design system and responsive layout
 - `script.js` — mobile menu, scroll reveal, compose demo interaction
-- `privacy.html` — privacy note
+- `privacy.html` — Privacy Policy
 - `llms.txt` — AI/answer-engine summary
 - `sitemap.xml`, `robots.txt`, `404.html`
 - `assets/` — logo, favicon, fonts, Open Graph image

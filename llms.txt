@@ -4,7 +4,7 @@
 
 ## What it is
 
-FollowLoop for Gmail is a Gmail follow-up reminder and email follow-up tracker for freelancers, salespeople, recruiters and small business owners in the US and EU who use Gmail.
+FollowLoop for Gmail is a Gmail follow-up reminder for freelancers, salespeople, recruiters and small business owners in the US and EU who use Gmail.
 
 After sending an email, tap “Remind me in 2 days” inside Gmail. FollowLoop reminds you when it is time to follow up. You send the follow-up and get paid.
 
@@ -13,37 +13,31 @@ It is honest by design:
 - It does not use a tracking pixel for real open tracking.
 - It does not sync across devices.
 
-## Free plan
+## Free for now
 
-- 5 active follow-ups
-- 6 ready messages
-- Delete follow-ups
-- Manual open marking
-- No account, no signup
-- Data stays in your browser
+Every feature is unlocked right now. No account, no card, no trial clock.
 
-## Extra plan
+Five features are marked FREE for now inside the extension and will become paid later:
+- Remind again and again — Day 2, Day 5, Day 9, up to 10 times. Stops when they reply.
+- Ready messages to copy — 9 polite follow-up templates, plus your own saved messages.
+- Follow up with many people — write one message, we make a personal copy for each person.
+- Give this work to a teammate — assign a follow-up, add a note, and mail your teammate about it.
+- Tags, pin, search, snooze — monthly repeat, This Week and Overdue views.
 
-- Unlimited follow-ups
-- All 10 ready messages plus your own
-- Remind again and again up to 10 times (Day 2, 5, 9)
-- Interested-people alerts
-- Invoice nudges
-- Team assign
+Also included:
 - Summary of who is waiting
+- Remind me to follow up
+- Waiting for a reply
+- Interested people alerts
 
-## Pricing
-
-- Founding offer: $2/month for the first 100 users. Price locked for life.
-- Then: $6/month billed annually ($72/year), or $9/month month-to-month.
-- 7-day refund. Cancel anytime. No charge from next month.
+There is no auto-send and no open tracking. Reminders are yours, and you always press Send yourself.
 
 ## Links
 
 - Website: https://followloop.zstech.space/
-- Privacy note: https://followloop.zstech.space/privacy.html
+- Privacy Policy: https://followloop.zstech.space/privacy.html
 - ZS Tech: https://zstech.space/
-- Contact: mailto:zstech103@gmail.com
+- Contact: mailto:hello@zstech.space
 
 ## Disclaimer
 

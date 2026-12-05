@@ -1,6 +1,6 @@
 /* ============================================================
    FollowLoop for Gmail — landing page
-   Matched to the extension: dark navy, purple → blue, gold Extra.
+   Matched to the extension: dark navy, purple → blue, gold highlights.
    ============================================================ */
 
 @font-face {
@@ -1574,6 +1574,57 @@ thead .col-fl {
   margin: 0 auto;
 }
 
+.pricing-grid--single {
+  grid-template-columns: 1fr;
+  max-width: 780px;
+}
+
+.free-now-headline {
+  margin-top: 8px;
+  font-size: clamp(30px, 4vw, 44px);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+}
+
+.free-now-list li {
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.free-now-list li > span:not(.free-tag) {
+  flex: 1 1 320px;
+}
+
+.free-now-list b {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.free-tag {
+  flex: none;
+  margin-left: auto;
+  padding: 3px 8px;
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  border-radius: 999px;
+  background: rgba(212, 175, 55, 0.14);
+  color: var(--gold-2);
+  font-family: var(--font-mono);
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.free-now-honest {
+  margin-top: -4px;
+  margin-bottom: 22px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
 .price-card {
   position: relative;
   padding: 28px;
@@ -1675,29 +1726,6 @@ thead .col-fl {
   height: 15px;
   margin-top: 2px;
   color: var(--green);
-}
-
-.founding-checkout {
-  margin-top: 16px;
-}
-
-.checkout-row {
-  display: flex;
-  gap: 10px;
-  margin-top: 10px;
-}
-
-.checkout-row .btn {
-  flex: 1;
-  padding: 0 12px;
-  font-size: 12px;
-}
-
-.checkout-note {
-  margin-top: 10px;
-  color: var(--dim);
-  font-size: 10.5px;
-  line-height: 1.5;
 }
 
 /* ---------- faq ---------- */
@@ -2173,10 +2201,6 @@ details[open] .faq-plus::after {
     margin-left: 0;
   }
 
-  .checkout-row {
-    flex-direction: column;
-  }
-
   .footer-grid {
     grid-template-columns: 1fr;
   }
@@ -2233,6 +2257,22 @@ details[open] .faq-plus::after {
 
   .price-card {
     padding: 22px;
+  }
+
+  .free-now-list li {
+    display: grid;
+    grid-template-columns: 15px 1fr;
+    gap: 6px 10px;
+  }
+
+  .free-now-list li > span:not(.free-tag) {
+    grid-column: 2;
+  }
+
+  .free-now-list .free-tag {
+    grid-column: 2;
+    justify-self: start;
+    margin-left: 0;
   }
 
   .price-amount {
