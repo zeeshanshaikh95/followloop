@@ -35,7 +35,8 @@ There is no auto-send and no open tracking. Reminders are yours, and you always 
 ## Links
 
 - Website: https://followloop.zstech.space/
-- Privacy Policy: https://followloop.zstech.space/privacy.html
+- Privacy Policy: https://followloop.zstech.space/privacy-policy.html
+- Support: https://followloop.zstech.space/support
 - ZS Tech: https://zstech.space/
 - Contact: mailto:hello@zstech.space
 

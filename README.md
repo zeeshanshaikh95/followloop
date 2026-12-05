@@ -35,7 +35,8 @@ After DNS propagates, GitHub will provision the HTTPS certificate. Then enable *
 - `index.html` — page, copy, SEO/AEO/GEO meta, FAQ + SoftwareApplication JSON-LD
 - `styles.css` — design system and responsive layout
 - `script.js` — mobile menu, scroll reveal, compose demo interaction
-- `privacy.html` — Privacy Policy
+- `privacy-policy.html` — Privacy Policy
+- `support.html` — Support
 - `llms.txt` — AI/answer-engine summary
 - `sitemap.xml`, `robots.txt`, `404.html`
 - `assets/` — logo, favicon, fonts, Open Graph image
