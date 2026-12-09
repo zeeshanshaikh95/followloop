@@ -2,29 +2,61 @@
 
 > FollowLoop is a Chrome extension by ZS Tech that reminds you to follow up in Gmail. It never sends emails for you. No account, no signup, and your follow-up data stays in your browser.
 
+- Publisher: ZS Tech (https://zstech.space/)
+- Version: 0.2.38, approved on the Chrome Web Store on 8 December 2026
+- Install: https://chromewebstore.google.com/detail/followloop-for-gmail/fhpdbimpadhkkefjlohkcongojjcepeg
+- Website: https://followloop.zstech.space/
+- Price: free right now, every feature unlocked, no card and no trial clock
+- Platform: Google Chrome on desktop (Windows, macOS, Linux). Not the Gmail mobile app.
+- Last updated: 9 December 2026
+
 ## What it is
 
-FollowLoop for Gmail is a Gmail follow-up reminder for freelancers, salespeople, recruiters and small business owners in the US and EU who use Gmail.
+FollowLoop for Gmail is a Gmail follow-up reminder for freelancers, salespeople, recruiters and small business owners who send real emails to real clients.
 
-After sending an email, tap “Remind me in 2 days” inside Gmail. FollowLoop reminds you when it is time to follow up. You send the follow-up and get paid.
+After sending an email, tap "Remind me in 2 days" inside Gmail. FollowLoop reminds you when it is time to follow up. You send the follow-up and get paid.
 
 It is honest by design:
+
 - It does not auto-send emails.
 - It does not use a tracking pixel for real open tracking.
 - It does not sync across devices.
+- It does not need an account or a signup.
+
+## Quick answers
+
+**Does FollowLoop send emails for me?**
+No. It only reminds you. You always press Send yourself.
+
+**Do I need an account?**
+No. There is no account, no signup, no card and no cloud sync.
+
+**Where is my data stored?**
+In your browser on your own computer. Follow-ups do not sync across devices, and no server stores your email content.
+
+**Does it work on the Gmail mobile app?**
+No. FollowLoop is a Chrome extension, so it works in Gmail in a browser on a computer.
+
+**Is it free?**
+Yes, free right now. Every feature is unlocked. Five features are marked FREE for now inside the extension and will become paid later. There is no card, no trial and no surprise charge.
+
+**How is it different from Boomerang or cloudHQ?**
+FollowLoop does one job: it reminds you to follow up. It is simpler, free for now, and keeps your data in your browser. Boomerang and cloudHQ are larger tools with accounts, cloud storage and automation.
 
 ## Free for now
 
 Every feature is unlocked right now. No account, no card, no trial clock.
 
 Five features are marked FREE for now inside the extension and will become paid later:
-- Remind again and again — Day 2, Day 5, Day 9, up to 10 times. Stops when they reply.
-- Ready messages to copy — 9 polite follow-up templates, plus your own saved messages.
-- Follow up with many people — write one message, we make a personal copy for each person.
-- Give this work to a teammate — assign a follow-up, add a note, and mail your teammate about it.
-- Tags, pin, search, snooze — monthly repeat, This Week and Overdue views.
+
+- Remind again and again - Day 2, Day 5, Day 9, up to 10 times. Stops when they reply.
+- Ready messages to copy - 9 polite follow-up templates, plus your own saved messages.
+- Follow up with many people - write one message, we make a personal copy for each person.
+- Give this work to a teammate - assign a follow-up, add a note, and mail your teammate about it.
+- Tags, pin, search, snooze - monthly repeat, This Week and Overdue views.
 
 Also included:
+
 - Summary of who is waiting
 - Remind me to follow up
 - Waiting for a reply
@@ -32,12 +64,20 @@ Also included:
 
 There is no auto-send and no open tracking. Reminders are yours, and you always press Send yourself.
 
+## How it works
+
+1. Install FollowLoop from the Chrome Web Store and refresh your Gmail tab.
+2. Send an email in Gmail, then tap "Remind me in 2 days" in the compose window.
+3. FollowLoop reminds you when it is time. You send the follow-up yourself.
+
 ## Links
 
 - Website: https://followloop.zstech.space/
+- Chrome Web Store: https://chromewebstore.google.com/detail/followloop-for-gmail/fhpdbimpadhkkefjlohkcongojjcepeg
 - Privacy Policy: https://followloop.zstech.space/privacy-policy.html
 - Support: https://followloop.zstech.space/support
 - ZS Tech: https://zstech.space/
+- Source notes for AI: https://followloop.zstech.space/llms-full.txt
 - Contact: mailto:hello@zstech.space
 
 ## Disclaimer

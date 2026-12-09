@@ -7,14 +7,18 @@
   <meta name="description" content="FollowLoop reminds you to follow up in Gmail so no client is forgotten. Free for now, every feature unlocked. No account, no card, your data stays private.">
   <meta name="keywords" content="gmail follow up extension, gmail follow up reminder, email follow up tracker, freelancer invoice follow up gmail, private gmail follow up extension no account, FollowLoop, Chrome extension">
   <meta name="author" content="ZS Tech">
+  <meta name="application-name" content="FollowLoop">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <meta name="theme-color" content="#0b1026">
   <link rel="canonical" href="https://followloop.zstech.space/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="FollowLoop for Gmail - llms.txt">
+  <link rel="alternate" type="text/plain" href="/llms-full.txt" title="FollowLoop for Gmail - full facts for AI">
 
   <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon.png">
   <link rel="apple-touch-icon" href="/assets/logo.png">
 
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="FollowLoop">
   <meta property="og:title" content="FollowLoop - Gmail Follow-Up Reminder &amp; Email Tracker">
   <meta property="og:description" content="FollowLoop reminds you to follow up in Gmail so no client is forgotten. Free for now, every feature unlocked. No account, no card, your data stays private.">
@@ -22,6 +26,7 @@
   <meta property="og:image" content="https://followloop.zstech.space/assets/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
   <meta property="og:image:alt" content="FollowLoop for Gmail — Never chase a client again.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="FollowLoop - Gmail Follow-Up Reminder &amp; Email Tracker">
@@ -35,91 +40,195 @@
   <link rel="stylesheet" href="/styles.css">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "Does FollowLoop auto-send my follow-up emails?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "No. FollowLoop never sends emails for you. It reminds you when it is time to follow up, and you send the email yourself."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Is my email data private?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes. There is no account and no signup. Your follow-ups stay in your browser on your computer. They do not sync across devices."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Does it work on mobile Gmail?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "No. FollowLoop is a Chrome extension, so it works in Gmail on a computer. The Gmail mobile app does not support Chrome extensions."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "How is FollowLoop different from Boomerang and cloudHQ?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "FollowLoop does one job: it reminds you to follow up. It is simpler, has a free plan for now, and keeps your data in your browser. Boomerang and cloudHQ are bigger tools with accounts and more features."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Is FollowLoop really free?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes. Every feature is free right now. Five features are marked FREE for now inside the extension and will become paid later — there is no card, no trial, and no surprise charge."
-        }
-      }
-    ]
-  }
-  </script>
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "FollowLoop",
-    "alternateName": "FollowLoop for Gmail",
-    "applicationCategory": "Productivity",
-    "operatingSystem": "Chrome",
-    "description": "FollowLoop is a private Gmail follow-up reminder extension. It reminds you when it is time to follow up. It never sends emails for you.",
-    "url": "https://followloop.zstech.space/",
-    "image": "https://followloop.zstech.space/assets/og-image.png",
-    "isAccessibleForFree": true,
-    "featureList": [
-      "Summary",
-      "Remind me to follow up",
-      "Waiting for a reply",
-      "Remind again and again",
-      "Ready messages",
-      "Follow up with many people",
-      "Give to a teammate",
-      "Interested people alerts"
-    ],
-    "publisher": {
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
       "@type": "Organization",
+      "@id": "https://followloop.zstech.space/#organization",
       "name": "ZS Tech",
-      "url": "https://zstech.space/"
+      "url": "https://zstech.space/",
+      "email": "hello@zstech.space",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://followloop.zstech.space/assets/logo.png",
+        "width": 128,
+        "height": 128
+      },
+      "sameAs": [
+        "https://github.com/zeeshanshaikh95/followloop"
+      ]
     },
-    "offers": [
-      {
+    {
+      "@type": "WebSite",
+      "@id": "https://followloop.zstech.space/#website",
+      "url": "https://followloop.zstech.space/",
+      "name": "FollowLoop",
+      "alternateName": "FollowLoop for Gmail",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://followloop.zstech.space/#organization"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://followloop.zstech.space/#primaryimage",
+      "url": "https://followloop.zstech.space/assets/og-image.png",
+      "width": 1200,
+      "height": 630,
+      "caption": "FollowLoop for Gmail - never chase a client again."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://followloop.zstech.space/#webpage",
+      "url": "https://followloop.zstech.space/",
+      "name": "FollowLoop - Gmail Follow-Up Reminder & Email Tracker",
+      "description": "FollowLoop reminds you to follow up in Gmail so no client is forgotten. Free for now, every feature unlocked. No account, no card, your data stays private.",
+      "isPartOf": {
+        "@id": "https://followloop.zstech.space/#website"
+      },
+      "about": {
+        "@id": "https://followloop.zstech.space/#app"
+      },
+      "primaryImageOfPage": {
+        "@id": "https://followloop.zstech.space/#primaryimage"
+      },
+      "inLanguage": "en",
+      "dateModified": "2026-12-09",
+      "publisher": {
+        "@id": "https://followloop.zstech.space/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://followloop.zstech.space/#app",
+      "name": "FollowLoop",
+      "alternateName": "FollowLoop for Gmail",
+      "description": "FollowLoop is a private Gmail follow-up reminder Chrome extension. It reminds you when it is time to follow up on an email you sent. It never sends emails for you and never uses a tracking pixel for open tracking.",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Email follow-up reminders",
+      "operatingSystem": "Chrome on desktop (Windows, macOS, Linux)",
+      "browserRequirements": "Google Chrome on desktop, with Gmail open in a browser tab",
+      "softwareVersion": "0.2.38",
+      "url": "https://followloop.zstech.space/",
+      "downloadUrl": "https://chromewebstore.google.com/detail/followloop-for-gmail/fhpdbimpadhkkefjlohkcongojjcepeg",
+      "installUrl": "https://chromewebstore.google.com/detail/followloop-for-gmail/fhpdbimpadhkkefjlohkcongojjcepeg",
+      "sameAs": [
+        "https://chromewebstore.google.com/detail/followloop-for-gmail/fhpdbimpadhkkefjlohkcongojjcepeg",
+        "https://github.com/zeeshanshaikh95/followloop"
+      ],
+      "image": "https://followloop.zstech.space/assets/og-image.png",
+      "screenshot": "https://followloop.zstech.space/assets/og-image.png",
+      "isAccessibleForFree": true,
+      "featureList": [
+        "Summary",
+        "Remind me to follow up",
+        "Waiting for a reply",
+        "Remind again and again",
+        "Ready messages",
+        "Follow up with many people",
+        "Give to a teammate",
+        "Interested people alerts"
+      ],
+      "offers": {
         "@type": "Offer",
-        "name": "Free (for now)",
         "price": "0",
         "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://chromewebstore.google.com/detail/followloop-for-gmail/fhpdbimpadhkkefjlohkcongojjcepeg",
         "description": "Every feature is unlocked. No account, no card, no trial clock. Five features are marked FREE for now and will become paid later."
-      }
-    ]
-  }
+      },
+      "publisher": {
+        "@id": "https://followloop.zstech.space/#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://followloop.zstech.space/#howto",
+      "name": "How to install FollowLoop for Gmail",
+      "description": "FollowLoop installs from the Chrome Web Store in about 20 seconds and works inside Gmail on desktop.",
+      "totalTime": "PT20S",
+      "tool": [
+        {
+          "@type": "HowToTool",
+          "name": "Google Chrome on desktop"
+        }
+      ],
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Add to Chrome",
+          "text": "Click Add to Chrome. The extension installs in your browser.",
+          "url": "https://followloop.zstech.space/#install"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Pin FollowLoop",
+          "text": "Pin FollowLoop. It appears next to your other extensions."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Open Gmail",
+          "text": "Open Gmail, send your next email and tap \"Remind me in 2 days\"."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://followloop.zstech.space/#faq",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://followloop.zstech.space/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does FollowLoop auto-send my follow-up emails?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. FollowLoop never sends emails for you. It reminds you when it is time to follow up, and you send the email yourself."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my email data private?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. There is no account and no signup. Your follow-ups stay in your browser on your computer. They do not sync across devices."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work on mobile Gmail?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. FollowLoop is a Chrome extension, so it works in Gmail on a computer. The Gmail mobile app does not support Chrome extensions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is FollowLoop different from Boomerang and cloudHQ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "FollowLoop does one job: it reminds you to follow up. It is simpler, has a free plan for now, and keeps your data in your browser. Boomerang and cloudHQ are bigger tools with accounts and more features."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is FollowLoop really free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every feature is free right now. Five features are marked FREE for now inside the extension and will become paid later — there is no card, no trial, and no surprise charge."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 </head>
 <body>
